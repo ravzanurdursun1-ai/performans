@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ana Sayfa - Kahve Molası</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>☕ Kahve Molası</h1>
+    <p>Bir fincan kahve, küçük bir mutluluk.</p>
+</header>
+<nav>
+    <ul class="menu">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li class="acilir"><a href="menu.html">Menü ▾</a>
+            <ul class="alt-menu">
+                <li><a href="menu.html#sicak">Sıcak İçecekler</a></li>
+                <li><a href="menu.html#soguk">Soğuk İçecekler</a></li>
+                <li><a href="menu.html#tatlilar">Tatlılar</a></li>
+                <li><a href="menu.html#yiyecekler">Yiyecekler</a></li>
+            </ul>
+        </li>
+        <li><a href="galeri.html">Galeri</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+    </ul>
+</nav>
+<main>
+    <!-- Slider: resimler HTML ve CSS ile değişir. -->
+    <div class="slider">
+        <input type="radio" name="slayt" id="slayt1" aria-label="Kahve" checked>
+        <input type="radio" name="slayt" id="slayt2" aria-label="Tatlı">
+        <input type="radio" name="slayt" id="slayt3" aria-label="Limonata">
+        <div class="slaytlar">
+            <div class="slayt bir"><img src="resimler/latte.png" alt="Bir fincan kahve"><div class="slayt-yazi"><h2>Kahve zamanı!</h2><p>Sıcacık bir mola vermeye ne dersin?</p></div></div>
+            <div class="slayt iki"><img src="resimler/tatli.svg" alt="Pasta"><div class="slayt-yazi"><h2>Tatlı bir mola</h2><p>Günün en güzel kısmı.</p></div></div>
+            <div class="slayt uc"><img src="resimler/limonata.png" alt="limonata"><div class="slayt-yazi"><h2>Serinletici lezzetler</h2><p>Soğuk içeceklerimizi keşfet.</p></div></div>
+        </div>
+        <div class="noktalar"><label for="slayt1" title="Kahve">●</label><label for="slayt2" title="Tatlı">●</label><label for="slayt3" title="Limonata">●</label></div>
+    </div>
+    <section class="giris">
+        <h2>Kafemize Hoş Geldiniz!</h2>
+        <p>Arkadaşlarınızla güzel vakit geçirebileceğiniz, kahve ve tatlılarımızı deneyebileceğiniz sıcak bir ortam sizi bekliyor, ekstra Fenerbahçe maçları izleye bilirsiniz.</p>
+        <a class="buton" href="menu.html">Menümüzü İncele</a>
+    </section>
+    <h2 class="ortala">En Sevilen Lezzetler</h2>
+    <div class="kartlar">
+        <div class="kart"><img src="resimler/latte.png" alt="Latte"><h3>Latte</h3><p>Yumuşak içimli sütlü kahve.</p><strong>110 TL</strong></div>
+        <div class="kart"><img src="resimler/cheesecake.png" alt="Cheesecake"><h3>Cheesecake</h3><p>Kahvenin en güzel eşlikçisi.</p><strong>145 TL</strong></div>
+        <div class="kart"><img src="resimler/limonata.png" alt="Limonata"><h3>Limonata</h3><p>Ferahlığın tadını çıkar.</p><strong>90 TL</strong></div>
+    </div>
+</main>
+<footer>
+    <p>© 2026 Kahve Molası | Web Tasarım Dersi Projesi</p>
+</footer>
+</body>
+</html>
