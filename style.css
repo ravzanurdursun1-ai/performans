@@ -49,8 +49,6 @@ p { line-height: 1.6; }
 .slider input { position: absolute; opacity: 0; }
 .slayt { display: none; position: relative; }
 .slayt img { display: block; width: 100%; height: 320px; object-fit: cover; }
-.slayt img { display: block; width: 100%; height: 320px; object-fit: cover; }
-.slayt img { display: block; width: 100%; height: 320px; object-fit: cover; }
 .slayt-yazi { position: absolute; left: 0; right: 0; bottom: 0; padding: 14px 22px 42px; text-align: center; background-color: rgba(63, 44, 32, 0.72); color: white; }
 .slayt-yazi h2, .slayt-yazi p { margin: 4px; }
 #slayt1:checked ~ .slaytlar .bir { display: block; }
