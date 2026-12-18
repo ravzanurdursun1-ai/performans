@@ -1,6 +1,13 @@
 /* Genel sayfa düzeni */
 * { box-sizing: border-box; }
+
 body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #594338;
+    color: white;
+}
+
 .drink {
     position: fixed;
     width: 90px;
@@ -18,17 +25,14 @@ body {
     bottom: 16px;
     right: 16px;
 }
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background-color: #594338;
-    color: #white;
-}
+
 header {
     background-color: #594338;
-    color: #white;
+    color: white;
     text-align: center;
     padding: 22px;
 }
+
 header h1 { font-family: Georgia, serif; margin: 0 0 8px; }
 header p { margin: 0; }
 nav { background-color: #776149; }
@@ -36,6 +40,7 @@ nav { background-color: #776149; }
 .menu li { position: relative; }
 .menu a { display: block; padding: 15px 22px; color: white; text-decoration: none; }
 .menu a:hover, .menu a:focus { background-color: #594338; }
+
 /* Açılır menü */
 .alt-menu { display: none; position: absolute; top: 100%; left: 0; z-index: 10; min-width: 185px; list-style: none; padding: 0; margin: 0; background-color: #776149; }
 .acilir:hover .alt-menu, .acilir:focus-within .alt-menu { display: block; }
@@ -44,12 +49,11 @@ h2, h3 { font-family: Georgia, serif; }
 p { line-height: 1.6; }
 .ortala, .sayfa-baslik { text-align: center; }
 .sayfa-baslik { font-size: 30px; margin: 25px 0; }
+
 /* Slider */
 .slider { position: relative; overflow: hidden; border-radius: 8px; background-color: #b7c3a5; }
 .slider input { position: absolute; opacity: 0; }
 .slayt { display: none; position: relative; }
-.slayt img { display: block; width: 100%; height: 320px; object-fit: cover; }
-.slayt img { display: block; width: 100%; height: 320px; object-fit: cover; }
 .slayt img { display: block; width: 100%; height: 320px; object-fit: cover; }
 .slayt-yazi { position: absolute; left: 0; right: 0; bottom: 0; padding: 14px 22px 42px; text-align: center; background-color: rgba(63, 44, 32, 0.72); color: white; }
 .slayt-yazi h2, .slayt-yazi p { margin: 4px; }
@@ -64,6 +68,7 @@ p { line-height: 1.6; }
 #slayt1:focus-visible ~ .noktalar label[for="slayt1"],
 #slayt2:focus-visible ~ .noktalar label[for="slayt2"],
 #slayt3:focus-visible ~ .noktalar label[for="slayt3"] { outline: 2px solid white; }
+
 /* Ana sayfa kartları */
 .giris { text-align: center; padding: 18px 25px 26px; margin: 18px 0; }
 .buton { display: inline-block; background-color: #68784f; color: white; text-decoration: none; padding: 11px 20px; border-radius: 5px; }
@@ -74,6 +79,7 @@ p { line-height: 1.6; }
 .kart h3 { margin: 14px 10px 8px; }
 .kart p { margin: 8px; }
 .kart strong { color: #68784f; }
+
 /* Hakkımızda ve iletişim */
 .hakkimizda, .iletisim { display: flex; flex-wrap: wrap; gap: 25px; align-items: center; }
 .hakkimizda img { width: 48%; border-radius: 8px; }
@@ -83,6 +89,7 @@ p { line-height: 1.6; }
 .bilgi h2 { margin-top: 0; }
 .bilgi iframe { border-radius: 5px; }
 .not { font-size: 13px; color: #786b60; }
+
 /* Menü fiyatları */
 .fiyat-listeleri { display: flex; flex-wrap: wrap; gap: 20px; }
 .fiyat-karti { flex: 1 1 340px; background-color: white; padding: 16px; border: 1px solid #e3d9ca; border-radius: 8px; }
@@ -92,15 +99,17 @@ table { width: 100%; border-collapse: collapse; }
 th, td { text-align: left; padding: 10px; border-bottom: 1px solid #e9dfd2; }
 th { background-color: #eee5d7; }
 th:last-child, td:last-child { text-align: right; }
+
 /* Galeri rollover */
 .galeri .kart { flex: 1 1 40%; }
 .rollover { position: relative; cursor: pointer; }
 footer { background-color: #594338; color: #fff6e6; text-align: center; padding: 12px; }
-footer p { margin: 0; }sssss
+footer p { margin: 0; }
+
 /* Telefon ekranı */
 @media (max-width: 600px) {
     .menu a { padding: 12px 10px; font-size: 14px; }
     .slayt img { height: 250px; }
     .hakkimizda img { width: 100%; }
     .galeri .kart { flex-basis: 100%; }
-}
+}s
